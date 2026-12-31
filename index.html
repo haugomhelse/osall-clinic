@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="no">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,7 +26,6 @@ content="Os Allmennpraksis, Brugata 36, 5200 Os. Fastlege, timebestilling, pasie
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 110px;
 }
 
 body {
@@ -43,7 +43,7 @@ a {
   color: var(--blue);
 }
 
-/* NAVIGATION */
+/* HEADER */
 
 .bar {
   background: white;
@@ -59,7 +59,6 @@ a {
   justify-content: space-between;
   gap: 15px;
   padding: 12px 0;
-  flex-wrap: wrap;
 }
 
 .brand {
@@ -69,30 +68,13 @@ a {
   font-weight: 800;
   letter-spacing: .05em;
   text-decoration: none;
+  color: var(--blue);
 }
 
 .brand img {
   width: 54px;
   height: 54px;
   object-fit: contain;
-}
-
-.navlinks {
-  display: flex;
-  align-items: center;
-  gap: 17px;
-  flex-wrap: wrap;
-}
-
-.navlinks > a {
-  font-size: 13px;
-  font-weight: 700;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.navlinks > a:hover {
-  text-decoration: underline;
 }
 
 /* LANGUAGE SWITCH */
@@ -103,6 +85,7 @@ a {
   background: var(--light);
   padding: 4px;
   border-radius: 22px;
+  margin-left: auto;
 }
 
 .switch button {
@@ -189,7 +172,6 @@ h3 {
   text-decoration: none;
   border-radius: 3px;
   margin: 10px 10px 0 0;
-  cursor: pointer;
 }
 
 .btn.outline {
@@ -198,7 +180,7 @@ h3 {
   color: white;
 }
 
-/* EMERGENCY INFORMATION */
+/* EMERGENCY */
 
 .urgent {
   background: #fff4ed;
@@ -215,7 +197,6 @@ h3 {
 
 .section {
   padding: 75px 0;
-  scroll-margin-top: 110px;
 }
 
 .pale {
@@ -304,7 +285,12 @@ h3 {
 
 .teamlist li {
   break-inside: avoid;
-  margin: 8px 0;
+  margin-bottom: 18px;
+}
+
+.teamlist span[data-lang] {
+  font-size: 14px;
+  color: #52627d;
 }
 
 .small {
@@ -370,20 +356,17 @@ body[data-active-lang="pl"] [data-lang="pl"] {
     columns: 1;
   }
 
-  .navlinks {
-    gap: 10px;
-  }
-
-  .nav {
-    align-items: flex-start;
-  }
-
   .brand {
     font-size: 13px;
   }
 
-  .navlinks > a {
-    font-size: 12px;
+  .brand img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .switch button {
+    padding: 6px 9px;
   }
 }
 
@@ -392,44 +375,23 @@ body[data-active-lang="pl"] [data-lang="pl"] {
 
 <body data-active-lang="no">
 
-<!-- NAVIGATION -->
+<!-- HEADER -->
 
 <header class="bar">
 
-<nav class="wrap nav" aria-label="Main navigation">
+<div class="wrap nav">
 
-<a class="brand" href="#home">
-  <img src="logo.png" alt="Os Allmennpraksis logo">
-  OS ALLMENNPRAKSIS
-</a>
+<div class="brand">
 
-<div class="navlinks">
+<img src="logo.png" alt="Os Allmennpraksis logo">
 
-<a href="#services">
-  <span data-lang="no">Tjenester</span>
-  <span data-lang="en">Services</span>
-  <span data-lang="pl">Usługi</span>
-</a>
+<span>OS ALLMENNPRAKSIS</span>
 
-<a href="#history">
-  <span data-lang="no">Historie</span>
-  <span data-lang="en">History</span>
-  <span data-lang="pl">Historia</span>
-</a>
+</div>
 
-<a href="#team">
-  <span data-lang="no">Ansatte</span>
-  <span data-lang="en">Team</span>
-  <span data-lang="pl">Zespół</span>
-</a>
-
-<a href="#contact">
-  <span data-lang="no">Kontakt</span>
-  <span data-lang="en">Contact</span>
-  <span data-lang="pl">Kontakt</span>
-</a>
-
-<div class="switch" role="group" aria-label="Language">
+<div class="switch"
+     role="group"
+     aria-label="Language">
 
 <button type="button"
         data-switch="no"
@@ -453,7 +415,6 @@ PL
 </div>
 
 </div>
-</nav>
 </header>
 
 <main>
@@ -480,12 +441,8 @@ for lokalsamfunnet gjennom 25 år.
 </p>
 
 <a class="btn"
-   href="https://tjenester.helsenorge.no/timeavtaler">
+href="https://tjenester.helsenorge.no/timeavtaler">
 Bestill time ↗
-</a>
-
-<a class="btn outline" href="#services">
-Våre tjenester ↓
 </a>
 
 </div>
@@ -500,12 +457,8 @@ for the local community for 25 years.
 </p>
 
 <a class="btn"
-   href="https://tjenester.helsenorge.no/timeavtaler">
+href="https://tjenester.helsenorge.no/timeavtaler">
 Book an appointment ↗
-</a>
-
-<a class="btn outline" href="#services">
-Our services ↓
 </a>
 
 </div>
@@ -520,12 +473,8 @@ i troska o lokalną społeczność od 25 lat.
 </p>
 
 <a class="btn"
-   href="https://tjenester.helsenorge.no/timeavtaler">
+href="https://tjenester.helsenorge.no/timeavtaler">
 Umów wizytę ↗
-</a>
-
-<a class="btn outline" href="#services">
-Nasze usługi ↓
 </a>
 
 </div>
@@ -537,7 +486,7 @@ Nasze usługi ↓
 </div>
 </section>
 
-<!-- EMERGENCY -->
+<!-- EMERGENCY INFORMATION -->
 
 <div class="wrap urgent">
 
@@ -787,7 +736,7 @@ Normaltariffen
 
 </article>
 
-<!-- CERTIFICATES -->
+<!-- GENERAL CERTIFICATES -->
 
 <article class="card">
 
@@ -814,11 +763,55 @@ Prisliste / Prices
 
 </article>
 
+<!-- SEAFARER AND OFFSHORE CERTIFICATES -->
+
+<article class="card">
+
+<h3 data-lang="no">
+Sjømanns- og petroleumsattester
+</h3>
+
+<h3 data-lang="en">
+Seafarer and offshore medical certificates
+</h3>
+
+<h3 data-lang="pl">
+Badania dla marynarzy i pracowników offshore
+</h3>
+
+<p data-lang="no">
+Helseundersøkelser og attester for sjøfolk,
+loser og arbeid offshore.
+Les om forberedelser, egenerklæring og priser
+på Lars Haugoms nettside.
+</p>
+
+<p data-lang="en">
+Medical examinations and certificates
+for seafarers, maritime pilots and offshore workers.
+See preparation instructions, declarations and prices
+on Lars Haugom's website.
+</p>
+
+<p data-lang="pl">
+Badania i zaświadczenia dla marynarzy,
+pilotów morskich oraz pracowników offshore.
+Informacje o przygotowaniu, formularzach i cenach
+znajdziesz na stronie Larsa Haugoma.
+</p>
+
+<a class="external"
+href="https://www.haular.net/attester">
+www.haular.net · Attester
+</a>
+
+</article>
+
 </div>
 </div>
 </section>
 
-<!-- HISTORY -->
+<!-- 25 YEAR HISTORY -->
 
 <section class="section history" id="history">
 
@@ -933,7 +926,7 @@ Nowoczesna przychodnia przy Brugata 36
 </div>
 </section>
 
-<!-- STAFF -->
+<!-- DOCTORS -->
 
 <section class="section" id="team">
 
@@ -945,12 +938,80 @@ Nowoczesna przychodnia przy Brugata 36
 
 <ul class="teamlist">
 
-<li>Thomas Aleksander Paulsen</li>
-<li>Lars Emil Haugom</li>
-<li>Nina Sundfjord</li>
-<li>Ingrid Eknes Blom</li>
-<li>Anette Hetlevik</li>
-<li>Kristine Parelius Folkvord</li>
+<li>
+
+<strong>Thomas Aleksander Paulsen</strong>
+<br>
+
+<span data-lang="no">
+Spesialist i allmennmedisin
+</span>
+
+<span data-lang="en">
+Specialist in general practice
+</span>
+
+<span data-lang="pl">
+Specjalista medycyny rodzinnej
+</span>
+
+</li>
+
+<li>
+
+<strong>Lars Emil Aga Haugom</strong>
+<br>
+
+<span data-lang="no">
+Spesialist i allmennmedisin,
+sjøfartslege og petroleumslege
+</span>
+
+<span data-lang="en">
+Specialist in general practice,
+seafarer medical examiner and petroleum doctor
+</span>
+
+<span data-lang="pl">
+Specjalista medycyny rodzinnej,
+lekarz medycyny morskiej i offshore
+</span>
+
+</li>
+
+<li>
+
+<strong>Nina Sundfjord</strong>
+<br>
+
+<span data-lang="no">
+Spesialist i allmennmedisin,
+sjøfartslege og petroleumslege
+</span>
+
+<span data-lang="en">
+Specialist in general practice,
+seafarer medical examiner and petroleum doctor
+</span>
+
+<span data-lang="pl">
+Specjalista medycyny rodzinnej,
+lekarz medycyny morskiej i offshore
+</span>
+
+</li>
+
+<li>
+<strong>Ingrid Eknes Blom</strong>
+</li>
+
+<li>
+<strong>Anette Hetlevik</strong>
+</li>
+
+<li>
+<strong>Kristine Parelius Folkvord</strong>
+</li>
 
 </ul>
 
@@ -1208,56 +1269,6 @@ Brugata 36 · 5200 Os ·
   }
 
   setLanguage(initialLanguage);
-
-
-  /*
-   * NAVIGATION FIX
-   *
-   * Handles internal navigation using JavaScript
-   * rather than relying on hash navigation.
-   *
-   * Intended to improve navigation when the page
-   * is embedded inside Google Sites.
-   */
-
-  document.querySelectorAll('a[href^="#"]').forEach(
-    function (link) {
-
-      link.addEventListener('click', function (event) {
-
-        const targetId =
-          link.getAttribute('href').substring(1);
-
-        const target =
-          document.getElementById(targetId);
-
-        if (!target) {
-          return;
-        }
-
-        event.preventDefault();
-
-        const header =
-          document.querySelector('.bar');
-
-        const offset = header
-          ? header.getBoundingClientRect().height + 12
-          : 0;
-
-        const targetPosition =
-          target.getBoundingClientRect().top
-          + window.scrollY
-          - offset;
-
-        window.scrollTo({
-          top: Math.max(0, targetPosition),
-          behavior: 'smooth'
-        });
-
-      });
-
-    }
-  );
 
 
   /* OPEN EXTERNAL LINKS IN NEW TABS */
