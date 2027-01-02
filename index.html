@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="no">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,10 +8,9 @@
 <title>Os Allmennpraksis | 25 år i Os</title>
 
 <meta name="description"
-content="Os Allmennpraksis, Brugata 36, 5200 Os. Fastlege, timebestilling, pasientinformasjon og 25 år med allmennmedisin.">
+content="Os Allmennpraksis, Brugata 36, 5200 Os. Fastlege, timebestilling, pasientinformasjon og helseattester.">
 
 <style>
-
 :root {
   --blue: #082866;
   --deep: #061b48;
@@ -20,13 +18,9 @@ content="Os Allmennpraksis, Brugata 36, 5200 Os. Fastlege, timebestilling, pasie
   --ink: #152b4b;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -39,11 +33,7 @@ body {
   margin: auto;
 }
 
-a {
-  color: var(--blue);
-}
-
-/* HEADER */
+a { color: var(--blue); }
 
 .bar {
   background: white;
@@ -59,6 +49,7 @@ a {
   justify-content: space-between;
   gap: 15px;
   padding: 12px 0;
+  flex-wrap: wrap;
 }
 
 .brand {
@@ -68,7 +59,6 @@ a {
   font-weight: 800;
   letter-spacing: .05em;
   text-decoration: none;
-  color: var(--blue);
 }
 
 .brand img {
@@ -76,8 +66,6 @@ a {
   height: 54px;
   object-fit: contain;
 }
-
-/* LANGUAGE SWITCH */
 
 .switch {
   display: flex;
@@ -103,8 +91,6 @@ a {
   color: white;
 }
 
-/* TYPOGRAPHY */
-
 h1, h2 {
   font-family: Georgia, serif;
   font-weight: 400;
@@ -122,9 +108,7 @@ h2 {
   margin: 10px 0 24px;
 }
 
-h3 {
-  line-height: 1.3;
-}
+h3 { line-height: 1.3; }
 
 .eyebrow {
   font-size: 12px;
@@ -132,8 +116,6 @@ h3 {
   letter-spacing: .16em;
   text-transform: uppercase;
 }
-
-/* HERO */
 
 .hero {
   background: linear-gradient(120deg, #061a47, #0d397d);
@@ -174,14 +156,6 @@ h3 {
   margin: 10px 10px 0 0;
 }
 
-.btn.outline {
-  background: transparent;
-  border: 1px solid #9ab5e4;
-  color: white;
-}
-
-/* EMERGENCY */
-
 .urgent {
   background: #fff4ed;
   border-left: 5px solid #b34324;
@@ -189,19 +163,11 @@ h3 {
   margin: 25px auto;
 }
 
-.urgent strong {
-  color: #8e2b16;
-}
+.urgent strong { color: #8e2b16; }
 
-/* SECTIONS */
+.section { padding: 75px 0; }
 
-.section {
-  padding: 75px 0;
-}
-
-.pale {
-  background: var(--light);
-}
+.pale { background: var(--light); }
 
 .lead {
   font-size: 19px;
@@ -227,13 +193,8 @@ h3 {
   font-size: 21px;
 }
 
-.card p {
-  margin: 0 0 12px;
-}
-
-.card a {
-  font-weight: bold;
-}
+.card p { margin: 0 0 12px; }
+.card a { font-weight: bold; }
 
 .split {
   display: grid;
@@ -247,16 +208,12 @@ h3 {
   padding: 22px;
 }
 
-/* HISTORY */
-
 .history {
   background: var(--blue);
   color: white;
 }
 
-.history .lead {
-  color: #e1eafa;
-}
+.history .lead { color: #e1eafa; }
 
 .milestones {
   display: grid;
@@ -275,8 +232,6 @@ h3 {
   display: block;
 }
 
-/* STAFF */
-
 .teamlist {
   columns: 2;
   column-gap: 45px;
@@ -293,11 +248,7 @@ h3 {
   color: #52627d;
 }
 
-.small {
-  font-size: 13px;
-}
-
-/* FOOTER */
+.small { font-size: 13px; }
 
 .footer {
   background: var(--deep);
@@ -305,23 +256,14 @@ h3 {
   padding: 35px 0;
 }
 
-.footer a {
-  color: white;
-}
+.footer a { color: white; }
+.footer p { font-size: 13px; }
 
-.footer p {
-  font-size: 13px;
-}
+.external::after { content: " ↗"; }
 
-.external::after {
-  content: " ↗";
-}
+/* SPRÅK */
 
-/* LANGUAGE VISIBILITY */
-
-[data-lang] {
-  display: none;
-}
+[data-lang] { display: none; }
 
 body[data-active-lang="no"] [data-lang="no"],
 body[data-active-lang="en"] [data-lang="en"],
@@ -329,10 +271,9 @@ body[data-active-lang="pl"] [data-lang="pl"] {
   display: revert;
 }
 
-/* MOBILE */
+/* MOBIL */
 
 @media (max-width: 800px) {
-
   .hero-grid,
   .grid,
   .split,
@@ -340,21 +281,10 @@ body[data-active-lang="pl"] [data-lang="pl"] {
     grid-template-columns: 1fr;
   }
 
-  .hero {
-    padding: 55px 0;
-  }
-
-  .hero img {
-    max-width: 210px;
-  }
-
-  .section {
-    padding: 52px 0;
-  }
-
-  .teamlist {
-    columns: 1;
-  }
+  .hero { padding: 55px 0; }
+  .hero img { max-width: 210px; }
+  .section { padding: 52px 0; }
+  .teamlist { columns: 1; }
 
   .brand {
     font-size: 13px;
@@ -369,7 +299,6 @@ body[data-active-lang="pl"] [data-lang="pl"] {
     padding: 6px 9px;
   }
 }
-
 </style>
 </head>
 
@@ -378,797 +307,625 @@ body[data-active-lang="pl"] [data-lang="pl"] {
 <!-- HEADER -->
 
 <header class="bar">
+  <div class="wrap nav">
 
-<div class="wrap nav">
+    <div class="brand">
+      <img src="logo.png" alt="Os Allmennpraksis logo">
+      <span>OS ALLMENNPRAKSIS</span>
+    </div>
 
-<div class="brand">
+    <div class="switch" role="group" aria-label="Language">
+      <button type="button" data-switch="no" class="active">NO</button>
+      <button type="button" data-switch="en">EN</button>
+      <button type="button" data-switch="pl">PL</button>
+    </div>
 
-<img src="logo.png" alt="Os Allmennpraksis logo">
-
-<span>OS ALLMENNPRAKSIS</span>
-
-</div>
-
-<div class="switch"
-     role="group"
-     aria-label="Language">
-
-<button type="button"
-        data-switch="no"
-        class="active"
-        aria-pressed="true">
-NO
-</button>
-
-<button type="button"
-        data-switch="en"
-        aria-pressed="false">
-EN
-</button>
-
-<button type="button"
-        data-switch="pl"
-        aria-pressed="false">
-PL
-</button>
-
-</div>
-
-</div>
+  </div>
 </header>
 
 <main>
 
-<!-- HERO -->
+<!-- FORSIDE -->
 
 <section class="hero" id="home">
+  <div class="wrap hero-grid">
 
-<div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">
+        OS ALLMENNPRAKSIS · 2001–2026
+      </div>
 
-<div>
+      <div data-lang="no">
+        <h1>Din fastlege i Os</h1>
+        <p>
+          Allmennmedisin, kontinuitet og omsorg
+          for lokalsamfunnet gjennom 25 år.
+        </p>
+        <a class="btn"
+           href="https://tjenester.helsenorge.no/timeavtaler">
+          Bestill time ↗
+        </a>
+      </div>
 
-<div class="eyebrow">
-OS ALLMENNPRAKSIS · 2001–2026
-</div>
+      <div data-lang="en">
+        <h1>Your general practice in Os</h1>
+        <p>
+          Primary healthcare, continuity and care
+          for the local community for 25 years.
+        </p>
+        <a class="btn"
+           href="https://tjenester.helsenorge.no/timeavtaler">
+          Book an appointment ↗
+        </a>
+      </div>
 
-<div data-lang="no">
+      <div data-lang="pl">
+        <h1>Twoja przychodnia w Os</h1>
+        <p>
+          Podstawowa opieka zdrowotna, ciągłość leczenia
+          i troska o lokalną społeczność od 25 lat.
+        </p>
+        <a class="btn"
+           href="https://tjenester.helsenorge.no/timeavtaler">
+          Umów wizytę ↗
+        </a>
+      </div>
+    </div>
 
-<h1>Din fastlege i Os</h1>
+    <img src="logo.png" alt="Os Allmennpraksis emblem">
 
-<p>
-Allmennmedisin, kontinuitet og omsorg
-for lokalsamfunnet gjennom 25 år.
-</p>
-
-<a class="btn"
-href="https://tjenester.helsenorge.no/timeavtaler">
-Bestill time ↗
-</a>
-
-</div>
-
-<div data-lang="en">
-
-<h1>Your general practice in Os</h1>
-
-<p>
-Primary healthcare, continuity and care
-for the local community for 25 years.
-</p>
-
-<a class="btn"
-href="https://tjenester.helsenorge.no/timeavtaler">
-Book an appointment ↗
-</a>
-
-</div>
-
-<div data-lang="pl">
-
-<h1>Twoja przychodnia w Os</h1>
-
-<p>
-Podstawowa opieka zdrowotna, ciągłość leczenia
-i troska o lokalną społeczność od 25 lat.
-</p>
-
-<a class="btn"
-href="https://tjenester.helsenorge.no/timeavtaler">
-Umów wizytę ↗
-</a>
-
-</div>
-
-</div>
-
-<img src="logo.png" alt="Os Allmennpraksis emblem">
-
-</div>
+  </div>
 </section>
 
-<!-- EMERGENCY INFORMATION -->
+<!-- AKUTT INFORMASJON -->
 
 <div class="wrap urgent">
 
-<div data-lang="no">
+  <div data-lang="no">
+    <strong>AKUTT SYK? RING, IKKE SKRIV!</strong><br>
+    Ring oss på
+    <a href="tel:+4756570120">56 57 01 20</a>,
+    legevakt <a href="tel:116117">116 117</a>
+    eller nødnummer <a href="tel:113">113</a>
+    ved livstruende situasjon.
+  </div>
 
-<strong>AKUTT SYK? RING, IKKE SKRIV!</strong>
+  <div data-lang="en">
+    <strong>URGENT MEDICAL PROBLEM? CALL, DO NOT MESSAGE!</strong><br>
+    Call the practice on
+    <a href="tel:+4756570120">56 57 01 20</a>,
+    out-of-hours medical service
+    <a href="tel:116117">116 117</a>,
+    or emergency services
+    <a href="tel:113">113</a>
+    if life is at risk.
+  </div>
 
-<br>
-
-Ring oss på
-<a href="tel:+4756570120">56 57 01 20</a>,
-legevakt
-<a href="tel:116117">116 117</a>
-eller nødnummer
-<a href="tel:113">113</a>
-ved livstruende situasjon.
-
-</div>
-
-<div data-lang="en">
-
-<strong>
-URGENT MEDICAL PROBLEM? CALL, DO NOT MESSAGE!
-</strong>
-
-<br>
-
-Call the practice on
-<a href="tel:+4756570120">56 57 01 20</a>,
-out-of-hours medical service
-<a href="tel:116117">116 117</a>,
-or emergency services
-<a href="tel:113">113</a>
-if life is at risk.
+  <div data-lang="pl">
+    <strong>PILNA POTRZEBA MEDYCZNA? ZADZWOŃ, NIE PISZ!</strong><br>
+    Przychodnia:
+    <a href="tel:+4756570120">56 57 01 20</a>,
+    pomoc lekarska poza godzinami pracy:
+    <a href="tel:116117">116 117</a>,
+    zagrożenie życia:
+    <a href="tel:113">113</a>.
+  </div>
 
 </div>
 
-<div data-lang="pl">
-
-<strong>
-PILNA POTRZEBA MEDYCZNA? ZADZWOŃ, NIE PISZ!
-</strong>
-
-<br>
-
-Przychodnia:
-<a href="tel:+4756570120">56 57 01 20</a>,
-pomoc lekarska poza godzinami pracy:
-<a href="tel:116117">116 117</a>,
-zagrożenie życia:
-<a href="tel:113">113</a>.
-
-</div>
-
-</div>
-
-<!-- SERVICES -->
+<!-- TJENESTER -->
 
 <section class="section pale" id="services">
-
 <div class="wrap">
 
-<div class="eyebrow">
-HELSENORGE · DIGITAL SERVICES
-</div>
-
-<h2 data-lang="no">
-Hva kan vi hjelpe deg med?
-</h2>
-
-<h2 data-lang="en">
-How can we help?
-</h2>
-
-<h2 data-lang="pl">
-W czym możemy pomóc?
-</h2>
-
-<p class="lead" data-lang="no">
-Bruk Helsenorge til timebestilling,
-reseptfornyelse og ikke-hastende meldinger.
-Du må logge inn for å bruke tjenestene.
-</p>
-
-<p class="lead" data-lang="en">
-Use Helsenorge to book appointments,
-renew prescriptions and send non-urgent messages.
-Sign-in is required.
-</p>
-
-<p class="lead" data-lang="pl">
-Skorzystaj z Helsenorge, aby umówić wizytę,
-odnowić receptę lub wysłać wiadomość
-w sprawie niewymagającej pilnej pomocy.
-Wymagane jest logowanie.
-</p>
-
-<div class="grid">
-
-<!-- APPOINTMENTS -->
-
-<article class="card">
-
-<h3 data-lang="no">Bestill time</h3>
-<h3 data-lang="en">Appointments</h3>
-<h3 data-lang="pl">Wizyty</h3>
-
-<p data-lang="no">
-Bestill eller administrer legetimen din.
-</p>
-
-<p data-lang="en">
-Book or manage your appointment.
-</p>
-
-<p data-lang="pl">
-Umów wizytę lub zarządzaj terminem.
-</p>
-
-<a class="external"
-href="https://tjenester.helsenorge.no/timeavtaler">
-Helsenorge
-</a>
-
-</article>
-
-<!-- PRESCRIPTIONS -->
-
-<article class="card">
-
-<h3 data-lang="no">Forny resept</h3>
-<h3 data-lang="en">Renew a prescription</h3>
-<h3 data-lang="pl">Przedłuż receptę</h3>
-
-<p data-lang="no">
-Be om fornyelse av faste medisiner.
-</p>
-
-<p data-lang="en">
-Request renewal of regular medicines.
-</p>
-
-<p data-lang="pl">
-Poproś o odnowienie recepty
-na stale przyjmowane leki.
-</p>
-
-<a class="external"
-href="https://tjenester.helsenorge.no/fastlegen/forny-resept">
-Helsenorge
-</a>
-
-</article>
-
-<!-- DIGITAL CONTACT -->
-
-<article class="card">
-
-<h3 data-lang="no">
-eKontakt / eKonsultasjon
-</h3>
-
-<h3 data-lang="en">
-Secure messages / e-consultations
-</h3>
-
-<h3 data-lang="pl">
-Wiadomości / e-konsultacje
-</h3>
-
-<p data-lang="no">
-Kun for ikke-hastende henvendelser.
-Svar kan ta opptil én uke.
-Kveldstakst kan gjelde for e-konsultasjon.
-</p>
-
-<p data-lang="en">
-Non-urgent matters only.
-Replies may take up to one week.
-Evening fees may apply to e-consultations.
-</p>
-
-<p data-lang="pl">
-Tylko sprawy niepilne.
-Odpowiedź może potrwać do tygodnia.
-Za e-konsultację może obowiązywać opłata wieczorna.
-</p>
-
-<a class="external"
-href="https://tjenester.helsenorge.no/meldinger/skriv-melding">
-Helsenorge
-</a>
-
-</article>
-
-<!-- CO-PAYMENTS -->
-
-<article class="card">
-
-<h3 data-lang="no">Egenandeler</h3>
-<h3 data-lang="en">Patient co-payments</h3>
-<h3 data-lang="pl">Opłaty pacjenta</h3>
-
-<p data-lang="no">
-Oversikt over registrerte egenandeler.
-</p>
-
-<p data-lang="en">
-View registered patient co-payments.
-</p>
-
-<p data-lang="pl">
-Sprawdź zarejestrowane opłaty własne.
-</p>
-
-<a class="external"
-href="https://helsenorge.no/min-helse/mine-egenandeler">
-Helsenorge
-</a>
-
-</article>
-
-<!-- FEES -->
-
-<article class="card">
-
-<h3 data-lang="no">Priser og takster</h3>
-<h3 data-lang="en">Fees and tariffs</h3>
-<h3 data-lang="pl">Cennik i opłaty</h3>
-
-<p data-lang="no">
-Se normaltariffen for legetjenester.
-</p>
-
-<p data-lang="en">
-See the Norwegian medical fee schedule.
-</p>
-
-<p data-lang="pl">
-Zobacz norweski wykaz opłat za usługi lekarskie.
-</p>
-
-<a class="external"
-href="https://normaltariffen.legeforeningen.no/">
-Normaltariffen
-</a>
-
-</article>
-
-<!-- GENERAL CERTIFICATES -->
-
-<article class="card">
-
-<h3 data-lang="no">Helseattester</h3>
-<h3 data-lang="en">Medical certificates</h3>
-<h3 data-lang="pl">Zaświadczenia lekarskie</h3>
-
-<p data-lang="no">
-Se klinikkens prisinformasjon for attester.
-</p>
-
-<p data-lang="en">
-View the practice's certificate fee information.
-</p>
-
-<p data-lang="pl">
-Sprawdź informacje o opłatach za zaświadczenia.
-</p>
-
-<a class="external"
-href="https://drive.google.com/drive/folders/1_hbudC-kkHSHdj-znPIrORIlHQ28ZV4y?usp=share_link">
-Prisliste / Prices
-</a>
-
-</article>
-
-<!-- SEAFARER AND OFFSHORE CERTIFICATES -->
-
-<article class="card">
-
-<h3 data-lang="no">
-Sjømanns- og petroleumsattester
-</h3>
-
-<h3 data-lang="en">
-Seafarer and offshore medical certificates
-</h3>
-
-<h3 data-lang="pl">
-Badania dla marynarzy i pracowników offshore
-</h3>
-
-<p data-lang="no">
-Helseundersøkelser og attester for sjøfolk,
-loser og arbeid offshore.
-Les om forberedelser, egenerklæring og priser
-på Lars Haugoms nettside.
-</p>
-
-<p data-lang="en">
-Medical examinations and certificates
-for seafarers, maritime pilots and offshore workers.
-See preparation instructions, declarations and prices
-on Lars Haugom's website.
-</p>
-
-<p data-lang="pl">
-Badania i zaświadczenia dla marynarzy,
-pilotów morskich oraz pracowników offshore.
-Informacje o przygotowaniu, formularzach i cenach
-znajdziesz na stronie Larsa Haugoma.
-</p>
-
-<a class="external"
-href="https://www.haular.net/attester">
-www.haular.net · Attester
-</a>
-
-</article>
-
-</div>
+  <div class="eyebrow">HELSENORGE · DIGITAL SERVICES</div>
+
+  <h2 data-lang="no">Hva kan vi hjelpe deg med?</h2>
+  <h2 data-lang="en">How can we help?</h2>
+  <h2 data-lang="pl">W czym możemy pomóc?</h2>
+
+  <p class="lead" data-lang="no">
+    Bruk Helsenorge til timebestilling, reseptfornyelse
+    og ikke-hastende meldinger.
+    Du må logge inn for å bruke tjenestene.
+  </p>
+
+  <p class="lead" data-lang="en">
+    Use Helsenorge to book appointments, renew prescriptions
+    and send non-urgent messages. Sign-in is required.
+  </p>
+
+  <p class="lead" data-lang="pl">
+    Skorzystaj z Helsenorge, aby umówić wizytę,
+    odnowić receptę lub wysłać wiadomość
+    w sprawie niewymagającej pilnej pomocy.
+    Wymagane jest logowanie.
+  </p>
+
+  <div class="grid">
+
+    <!-- TIMEBESTILLING -->
+
+    <article class="card">
+      <h3 data-lang="no">Bestill time</h3>
+      <h3 data-lang="en">Appointments</h3>
+      <h3 data-lang="pl">Wizyty</h3>
+
+      <p data-lang="no">
+        Bestill eller administrer legetimen din.
+      </p>
+      <p data-lang="en">
+        Book or manage your appointment.
+      </p>
+      <p data-lang="pl">
+        Umów wizytę lub zarządzaj terminem.
+      </p>
+
+      <a class="external"
+         href="https://tjenester.helsenorge.no/timeavtaler">
+        Helsenorge
+      </a>
+    </article>
+
+    <!-- RESEPTER -->
+
+    <article class="card">
+      <h3 data-lang="no">Forny resept</h3>
+      <h3 data-lang="en">Renew a prescription</h3>
+      <h3 data-lang="pl">Przedłuż receptę</h3>
+
+      <p data-lang="no">
+        Be om fornyelse av faste medisiner.
+      </p>
+      <p data-lang="en">
+        Request renewal of regular medicines.
+      </p>
+      <p data-lang="pl">
+        Poproś o odnowienie recepty na stale przyjmowane leki.
+      </p>
+
+      <a class="external"
+         href="https://tjenester.helsenorge.no/fastlegen/forny-resept">
+        Helsenorge
+      </a>
+    </article>
+
+    <!-- DIGITAL KONTAKT -->
+
+    <article class="card">
+      <h3 data-lang="no">eKontakt / eKonsultasjon</h3>
+      <h3 data-lang="en">Secure messages / e-consultations</h3>
+      <h3 data-lang="pl">Wiadomości / e-konsultacje</h3>
+
+      <p data-lang="no">
+        Kun for ikke-hastende henvendelser.
+        Svar kan ta opptil én uke.
+        Kveldstakst kan gjelde for e-konsultasjon.
+      </p>
+
+      <p data-lang="en">
+        Non-urgent matters only.
+        Replies may take up to one week.
+        Evening fees may apply to e-consultations.
+      </p>
+
+      <p data-lang="pl">
+        Tylko sprawy niepilne.
+        Odpowiedź może potrwać do tygodnia.
+        Za e-konsultację może obowiązywać opłata wieczorna.
+      </p>
+
+      <a class="external"
+         href="https://tjenester.helsenorge.no/meldinger/skriv-melding">
+        Helsenorge
+      </a>
+    </article>
+
+    <!-- EGENANDELER -->
+
+    <article class="card">
+      <h3 data-lang="no">Egenandeler</h3>
+      <h3 data-lang="en">Patient co-payments</h3>
+      <h3 data-lang="pl">Opłaty pacjenta</h3>
+
+      <p data-lang="no">
+        Oversikt over registrerte egenandeler.
+      </p>
+      <p data-lang="en">
+        View registered patient co-payments.
+      </p>
+      <p data-lang="pl">
+        Sprawdź zarejestrowane opłaty własne.
+      </p>
+
+      <a class="external"
+         href="https://helsenorge.no/min-helse/mine-egenandeler">
+        Helsenorge
+      </a>
+    </article>
+
+    <!-- PRISER -->
+
+    <article class="card">
+      <h3 data-lang="no">Priser og takster</h3>
+      <h3 data-lang="en">Fees and tariffs</h3>
+      <h3 data-lang="pl">Cennik i opłaty</h3>
+
+      <p data-lang="no">
+        Se normaltariffen for legetjenester.
+      </p>
+      <p data-lang="en">
+        See the Norwegian medical fee schedule.
+      </p>
+      <p data-lang="pl">
+        Zobacz norweski wykaz opłat za usługi lekarskie.
+      </p>
+
+      <a class="external"
+         href="https://normaltariffen.legeforeningen.no/">
+        Normaltariffen
+      </a>
+    </article>
+
+    <!-- HELSEATTESTER -->
+
+    <article class="card">
+      <h3 data-lang="no">Helseattester</h3>
+      <h3 data-lang="en">Medical certificates</h3>
+      <h3 data-lang="pl">Zaświadczenia lekarskie</h3>
+
+      <p data-lang="no">
+        Se klinikkens prisinformasjon for attester.
+      </p>
+      <p data-lang="en">
+        View the practice's certificate fee information.
+      </p>
+      <p data-lang="pl">
+        Sprawdź informacje o opłatach za zaświadczenia.
+      </p>
+
+      <a class="external"
+         href="https://drive.google.com/drive/folders/1_hbudC-kkHSHdj-znPIrORIlHQ28ZV4y?usp=share_link">
+        Prisliste / Prices
+      </a>
+    </article>
+
+    <!-- SJØMANNS- OG PETROLEUMSATTESTER -->
+
+    <article class="card">
+
+      <h3 data-lang="no">
+        Sjømanns- og petroleumsattester
+      </h3>
+
+      <h3 data-lang="en">
+        Seafarer and offshore medical certificates
+      </h3>
+
+      <h3 data-lang="pl">
+        Badania dla marynarzy i pracowników offshore
+      </h3>
+
+      <p data-lang="no">
+        Helseundersøkelser og attester for sjøfolk,
+        loser og arbeid offshore.
+        Les om forberedelser, egenerklæring og priser
+        på Lars Haugoms nettside.
+      </p>
+
+      <p data-lang="en">
+        Medical examinations and certificates for seafarers,
+        maritime pilots and offshore workers.
+        See preparation instructions, declarations and prices
+        on Lars Haugom's website.
+      </p>
+
+      <p data-lang="pl">
+        Badania i zaświadczenia dla marynarzy,
+        pilotów morskich oraz pracowników offshore.
+        Informacje o przygotowaniu, formularzach i cenach
+        znajdziesz na stronie Larsa Haugoma.
+      </p>
+
+      <!-- KORRIGERT LENKE -->
+      <a class="external"
+         href="https://www.haular.net/"
+         target="_blank"
+         rel="noopener noreferrer">
+        www.haular.net · Attester
+      </a>
+
+    </article>
+
+  </div>
 </div>
 </section>
 
-<!-- 25 YEAR HISTORY -->
+<!-- 25 ÅRS HISTORIE -->
 
 <section class="section history" id="history">
-
 <div class="wrap">
 
-<div class="eyebrow">
-25 YEARS · 2001–2026
-</div>
+  <div class="eyebrow">25 YEARS · 2001–2026</div>
 
-<div data-lang="no">
+  <div data-lang="no">
+    <h2>25 år med allmennmedisin i Os</h2>
 
-<h2>25 år med allmennmedisin i Os</h2>
+    <p class="lead">
+      Os Allmennpraksis ble etablert i 2001.
+      Fra en mindre legepraksis har vi utviklet oss
+      til et moderne legesenter, med seks fastleger,
+      turnuslege og fire helsesekretærer.
+    </p>
 
-<p class="lead">
-Os Allmennpraksis ble etablert i 2001.
-Fra en mindre legepraksis har vi utviklet oss
-til et moderne legesenter, med seks fastleger,
-turnuslege og fire helsesekretærer.
-</p>
+    <p>
+      Gjennom 25 år har vi fulgt pasienter og familier
+      på tvers av generasjoner i Os og Bjørnafjorden.
+      Kontinuitet, tilgjengelighet og faglig kvalitet
+      står fortsatt sentralt.
+    </p>
+  </div>
 
-<p>
-Gjennom 25 år har vi fulgt pasienter og familier
-på tvers av generasjoner i Os og Bjørnafjorden.
-Kontinuitet, tilgjengelighet og faglig kvalitet
-står fortsatt sentralt.
-</p>
+  <div data-lang="en">
+    <h2>25 years of general practice in Os</h2>
 
-</div>
+    <p class="lead">
+      Founded in 2001, Os Allmennpraksis has grown
+      from a smaller practice into a modern medical centre,
+      with six general practitioners, a junior doctor
+      and four medical secretaries.
+    </p>
 
-<div data-lang="en">
+    <p>
+      For 25 years we have cared for patients and families
+      across generations in Os and Bjørnafjorden.
+      Continuity, accessibility and professional quality
+      remain at the heart of our work.
+    </p>
+  </div>
 
-<h2>25 years of general practice in Os</h2>
+  <div data-lang="pl">
+    <h2>25 lat opieki medycznej w Os</h2>
 
-<p class="lead">
-Founded in 2001, Os Allmennpraksis has grown
-from a smaller practice into a modern medical centre,
-with six general practitioners, a junior doctor
-and four medical secretaries.
-</p>
+    <p class="lead">
+      Os Allmennpraksis powstała w 2001 roku.
+      Z niewielkiej praktyki rozwinęła się
+      w nowoczesne centrum medyczne,
+      w którym pracuje sześciu lekarzy rodzinnych,
+      lekarz stażysta oraz cztery sekretarki medyczne.
+    </p>
 
-<p>
-For 25 years we have cared for patients and families
-across generations in Os and Bjørnafjorden.
-Continuity, accessibility and professional quality
-remain at the heart of our work.
-</p>
+    <p>
+      Od 25 lat opiekujemy się pacjentami i rodzinami
+      kolejnych pokoleń w Os i Bjørnafjorden.
+      Nadal stawiamy na ciągłość opieki,
+      dostępność i jakość usług.
+    </p>
+  </div>
 
-</div>
+  <div class="milestones">
 
-<div data-lang="pl">
+    <div class="milestone">
+      <strong>2001</strong>
+      <span data-lang="no">Praksisen etableres</span>
+      <span data-lang="en">Practice established</span>
+      <span data-lang="pl">Założenie przychodni</span>
+    </div>
 
-<h2>25 lat opieki medycznej w Os</h2>
+    <div class="milestone">
+      <strong>25</strong>
+      <span data-lang="no">År i lokalsamfunnet</span>
+      <span data-lang="en">Years serving the community</span>
+      <span data-lang="pl">Lat służby lokalnej społeczności</span>
+    </div>
 
-<p class="lead">
-Os Allmennpraksis powstała w 2001 roku.
-Z niewielkiej praktyki rozwinęła się
-w nowoczesne centrum medyczne,
-w którym pracuje sześciu lekarzy rodzinnych,
-lekarz stażysta oraz cztery sekretarki medyczne.
-</p>
+    <div class="milestone">
+      <strong>2026</strong>
+      <span data-lang="no">
+        Moderne legesenter i Brugata 36
+      </span>
+      <span data-lang="en">
+        Modern medical centre at Brugata 36
+      </span>
+      <span data-lang="pl">
+        Nowoczesna przychodnia przy Brugata 36
+      </span>
+    </div>
 
-<p>
-Od 25 lat opiekujemy się pacjentami i rodzinami
-kolejnych pokoleń w Os i Bjørnafjorden.
-Nadal stawiamy na ciągłość opieki,
-dostępność i jakość usług.
-</p>
+  </div>
 
-</div>
-
-<div class="milestones">
-
-<div class="milestone">
-
-<strong>2001</strong>
-
-<span data-lang="no">Praksisen etableres</span>
-<span data-lang="en">Practice established</span>
-<span data-lang="pl">Założenie przychodni</span>
-
-</div>
-
-<div class="milestone">
-
-<strong>25</strong>
-
-<span data-lang="no">År i lokalsamfunnet</span>
-<span data-lang="en">Years serving the community</span>
-<span data-lang="pl">Lat służby lokalnej społeczności</span>
-
-</div>
-
-<div class="milestone">
-
-<strong>2026</strong>
-
-<span data-lang="no">
-Moderne legesenter i Brugata 36
-</span>
-
-<span data-lang="en">
-Modern medical centre at Brugata 36
-</span>
-
-<span data-lang="pl">
-Nowoczesna przychodnia przy Brugata 36
-</span>
-
-</div>
-
-</div>
 </div>
 </section>
 
-<!-- DOCTORS -->
+<!-- LEGENE VÅRE -->
 
 <section class="section" id="team">
-
 <div class="wrap">
 
-<h2 data-lang="no">Legene våre</h2>
-<h2 data-lang="en">Our doctors</h2>
-<h2 data-lang="pl">Nasi lekarze</h2>
+  <h2 data-lang="no">Legene våre</h2>
+  <h2 data-lang="en">Our doctors</h2>
+  <h2 data-lang="pl">Nasi lekarze</h2>
 
-<ul class="teamlist">
+  <ul class="teamlist">
 
-<li>
+    <li>
+      <strong>Thomas Aleksander Paulsen</strong><br>
+      <span data-lang="no">Spesialist i allmennmedisin</span>
+      <span data-lang="en">Specialist in general practice</span>
+      <span data-lang="pl">Specjalista medycyny rodzinnej</span>
+    </li>
 
-<strong>Thomas Aleksander Paulsen</strong>
-<br>
+    <li>
+      <strong>Lars Emil Aga Haugom</strong><br>
+      <span data-lang="no">
+        Spesialist i allmennmedisin,
+        sjøfartslege og petroleumslege
+      </span>
+      <span data-lang="en">
+        Specialist in general practice,
+        seafarer medical examiner and petroleum doctor
+      </span>
+      <span data-lang="pl">
+        Specjalista medycyny rodzinnej,
+        lekarz medycyny morskiej i offshore
+      </span>
+    </li>
 
-<span data-lang="no">
-Spesialist i allmennmedisin
-</span>
+    <li>
+      <strong>Nina Sundfjord</strong><br>
+      <span data-lang="no">
+        Spesialist i allmennmedisin,
+        sjøfartslege og petroleumslege
+      </span>
+      <span data-lang="en">
+        Specialist in general practice,
+        seafarer medical examiner and petroleum doctor
+      </span>
+      <span data-lang="pl">
+        Specjalista medycyny rodzinnej,
+        lekarz medycyny morskiej i offshore
+      </span>
+    </li>
 
-<span data-lang="en">
-Specialist in general practice
-</span>
+    <li><strong>Ingrid Eknes Blom</strong></li>
+    <li><strong>Anette Hetlevik</strong></li>
+    <li><strong>Kristine Parelius Folkvord</strong></li>
 
-<span data-lang="pl">
-Specjalista medycyny rodzinnej
-</span>
+  </ul>
 
-</li>
+  <p data-lang="no">
+    Vikarer: Marie Øyerhamn, Tim Eskestrand og Arne Eilertsen.
+    I tillegg har vi turnuslege og helsesekretærer.
+  </p>
 
-<li>
+  <p data-lang="en">
+    Locum doctors include Marie Øyerhamn,
+    Tim Eskestrand and Arne Eilertsen.
+    The team also includes a junior doctor
+    and medical secretaries.
+  </p>
 
-<strong>Lars Emil Aga Haugom</strong>
-<br>
+  <p data-lang="pl">
+    Lekarze zastępujący: Marie Øyerhamn,
+    Tim Eskestrand i Arne Eilertsen.
+    W zespole pracują również lekarz stażysta
+    i sekretarki medyczne.
+  </p>
 
-<span data-lang="no">
-Spesialist i allmennmedisin,
-sjøfartslege og petroleumslege
-</span>
+  <p class="small" data-lang="no">
+    Bemanning og fravær kan endre seg.
+    Kontakt kontoret for oppdatert informasjon.
+  </p>
 
-<span data-lang="en">
-Specialist in general practice,
-seafarer medical examiner and petroleum doctor
-</span>
+  <p class="small" data-lang="en">
+    Staffing and availability may change.
+    Contact the practice for current information.
+  </p>
 
-<span data-lang="pl">
-Specjalista medycyny rodzinnej,
-lekarz medycyny morskiej i offshore
-</span>
-
-</li>
-
-<li>
-
-<strong>Nina Sundfjord</strong>
-<br>
-
-<span data-lang="no">
-Spesialist i allmennmedisin,
-sjøfartslege og petroleumslege
-</span>
-
-<span data-lang="en">
-Specialist in general practice,
-seafarer medical examiner and petroleum doctor
-</span>
-
-<span data-lang="pl">
-Specjalista medycyny rodzinnej,
-lekarz medycyny morskiej i offshore
-</span>
-
-</li>
-
-<li>
-<strong>Ingrid Eknes Blom</strong>
-</li>
-
-<li>
-<strong>Anette Hetlevik</strong>
-</li>
-
-<li>
-<strong>Kristine Parelius Folkvord</strong>
-</li>
-
-</ul>
-
-<p data-lang="no">
-Vikarer: Marie Øyerhamn, Tim Eskestrand
-og Arne Eilertsen.
-I tillegg har vi turnuslege og helsesekretærer.
-</p>
-
-<p data-lang="en">
-Locum doctors include Marie Øyerhamn,
-Tim Eskestrand and Arne Eilertsen.
-The team also includes a junior doctor
-and medical secretaries.
-</p>
-
-<p data-lang="pl">
-Lekarze zastępujący: Marie Øyerhamn,
-Tim Eskestrand i Arne Eilertsen.
-W zespole pracują również lekarz stażysta
-i sekretarki medyczne.
-</p>
-
-<p class="small" data-lang="no">
-Bemanning og fravær kan endre seg.
-Kontakt kontoret for oppdatert informasjon.
-</p>
-
-<p class="small" data-lang="en">
-Staffing and availability may change.
-Contact the practice for current information.
-</p>
-
-<p class="small" data-lang="pl">
-Skład zespołu i dostępność mogą się zmieniać.
-Aktualne informacje uzyskasz w przychodni.
-</p>
+  <p class="small" data-lang="pl">
+    Skład zespołu i dostępność mogą się zmieniać.
+    Aktualne informacje uzyskasz w przychodni.
+  </p>
 
 </div>
 </section>
 
-<!-- CONTACT -->
+<!-- ÅPNINGSTIDER OG KONTAKT -->
 
 <section class="section pale" id="contact">
-
 <div class="wrap split">
 
-<div>
+  <div>
 
-<h2 data-lang="no">
-Åpningstider og kontakt
-</h2>
+    <h2 data-lang="no">Åpningstider og kontakt</h2>
+    <h2 data-lang="en">Hours and contact</h2>
+    <h2 data-lang="pl">Godziny i kontakt</h2>
 
-<h2 data-lang="en">
-Hours and contact
-</h2>
+    <p>
+      <strong>Os Allmennpraksis</strong><br>
+      Brugata 36, 5200 Os<br>
+      <a href="tel:+4756570120">56 57 01 20</a>
+    </p>
 
-<h2 data-lang="pl">
-Godziny i kontakt
-</h2>
+    <div data-lang="no">
+      <p>
+        <strong>Telefontid:</strong><br>
+        08.30–11.30 og 13.00–14.30.
+      </p>
+      <p>
+        <strong>Laboratorium:</strong><br>
+        08.00–15.00 (mandag fra 08.30).<br>
+        Fredag siste prøvetaking 13.45.<br>
+        Lunsj 12.00–13.00.
+      </p>
+    </div>
 
-<p>
-<strong>Os Allmennpraksis</strong><br>
-Brugata 36, 5200 Os<br>
-<a href="tel:+4756570120">56 57 01 20</a>
-</p>
+    <div data-lang="en">
+      <p>
+        <strong>Telephone:</strong><br>
+        08:30–11:30 and 13:00–14:30.
+      </p>
+      <p>
+        <strong>Laboratory:</strong><br>
+        08:00–15:00 (Mondays from 08:30).<br>
+        Last Friday samples at 13:45.<br>
+        Lunch 12:00–13:00.
+      </p>
+    </div>
 
-<div data-lang="no">
+    <div data-lang="pl">
+      <p>
+        <strong>Telefon:</strong><br>
+        08:30–11:30 oraz 13:00–14:30.
+      </p>
+      <p>
+        <strong>Laboratorium:</strong><br>
+        08:00–15:00 (w poniedziałki od 08:30).<br>
+        W piątki ostatnie pobranie próbek o 13:45.<br>
+        Przerwa 12:00–13:00.
+      </p>
+    </div>
 
-<p>
-<strong>Telefontid:</strong><br>
-08.30–11.30 og 13.00–14.30.
-</p>
+  </div>
 
-<p>
-<strong>Laboratorium:</strong><br>
-08.00–15.00 (mandag fra 08.30).<br>
-Fredag siste prøvetaking 13.45.<br>
-Lunsj 12.00–13.00.
-</p>
+  <aside class="notice">
 
-</div>
+    <h3 data-lang="no">Finn oss</h3>
+    <h3 data-lang="en">Find us</h3>
+    <h3 data-lang="pl">Jak do nas trafić</h3>
 
-<div data-lang="en">
+    <p>Brugata 36 · 5200 Os</p>
 
-<p>
-<strong>Telephone:</strong><br>
-08:30–11:30 and 13:00–14:30.
-</p>
+    <p>
+      <a class="external"
+         href="https://www.google.com/maps/search/?api=1&amp;query=Brugata+36%2C+5200+Os">
+        Google Maps
+      </a>
+    </p>
 
-<p>
-<strong>Laboratory:</strong><br>
-08:00–15:00 (Mondays from 08:30).<br>
-Last Friday samples at 13:45.<br>
-Lunch 12:00–13:00.
-</p>
+    <p>
+      <a class="external"
+         href="https://tjenester.helsenorge.no/timeavtaler">
+        Helsenorge
+      </a>
+    </p>
 
-</div>
+    <p class="small" data-lang="no">
+      Ved akutt sykdom: ring.
+      Ikke bruk digitale meldinger.
+    </p>
 
-<div data-lang="pl">
+    <p class="small" data-lang="en">
+      For urgent illness: call.
+      Do not use digital messages.
+    </p>
 
-<p>
-<strong>Telefon:</strong><br>
-08:30–11:30 oraz 13:00–14:30.
-</p>
+    <p class="small" data-lang="pl">
+      W pilnych przypadkach dzwoń.
+      Nie korzystaj z wiadomości elektronicznych.
+    </p>
 
-<p>
-<strong>Laboratorium:</strong><br>
-08:00–15:00 (w poniedziałki od 08:30).<br>
-W piątki ostatnie pobranie próbek o 13:45.<br>
-Przerwa 12:00–13:00.
-</p>
-
-</div>
-
-</div>
-
-<aside class="notice">
-
-<h3 data-lang="no">Finn oss</h3>
-<h3 data-lang="en">Find us</h3>
-<h3 data-lang="pl">Jak do nas trafić</h3>
-
-<p>
-Brugata 36 · 5200 Os
-</p>
-
-<p>
-<a class="external"
-href="https://www.google.com/maps/search/?api=1&amp;query=Brugata+36%2C+5200+Os">
-Google Maps
-</a>
-</p>
-
-<p>
-<a class="external"
-href="https://tjenester.helsenorge.no/timeavtaler">
-Helsenorge
-</a>
-</p>
-
-<p class="small" data-lang="no">
-Ved akutt sykdom: ring.
-Ikke bruk digitale meldinger.
-</p>
-
-<p class="small" data-lang="en">
-For urgent illness: call.
-Do not use digital messages.
-</p>
-
-<p class="small" data-lang="pl">
-W pilnych przypadkach dzwoń.
-Nie korzystaj z wiadomości elektronicznych.
-</p>
-
-</aside>
+  </aside>
 
 </div>
 </section>
@@ -1178,122 +935,82 @@ Nie korzystaj z wiadomości elektronicznych.
 <!-- FOOTER -->
 
 <footer class="footer">
-
 <div class="wrap">
 
-<strong>
-Os Allmennpraksis · 2001–2026
-</strong>
+  <strong>Os Allmennpraksis · 2001–2026</strong>
 
-<p>
-Brugata 36 · 5200 Os ·
-<a href="tel:+4756570120">56 57 01 20</a>
-</p>
+  <p>
+    Brugata 36 · 5200 Os ·
+    <a href="tel:+4756570120">56 57 01 20</a>
+  </p>
 
-<p data-lang="no">
-25 år med allmennmedisin i Os.
-</p>
+  <p data-lang="no">
+    25 år med allmennmedisin i Os.
+  </p>
 
-<p data-lang="en">
-25 years of general practice in Os.
-</p>
+  <p data-lang="en">
+    25 years of general practice in Os.
+  </p>
 
-<p data-lang="pl">
-25 lat opieki medycznej w Os.
-</p>
+  <p data-lang="pl">
+    25 lat opieki medycznej w Os.
+  </p>
 
 </div>
 </footer>
 
-<!-- JAVASCRIPT -->
+<!-- SPRÅKVALG OG EKSTERNE LENKER -->
 
 <script>
-
 (function () {
 
-  /* LANGUAGE SWITCHING */
-
   function setLanguage(lang) {
-
     document.body.dataset.activeLang = lang;
     document.documentElement.lang = lang;
 
-    document.querySelectorAll('[data-switch]').forEach(
-      function (button) {
-
-        const active = button.dataset.switch === lang;
-
-        button.classList.toggle('active', active);
-
-        button.setAttribute(
-          'aria-pressed',
-          String(active)
-        );
-
-      }
-    );
+    document.querySelectorAll('[data-switch]').forEach(function (button) {
+      var active = button.dataset.switch === lang;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
 
     try {
       localStorage.setItem('osall-language', lang);
     } catch (error) {
       // Storage may be unavailable inside Google Sites.
     }
-
   }
 
-  document.querySelectorAll('[data-switch]').forEach(
-    function (button) {
+  document.querySelectorAll('[data-switch]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      setLanguage(button.dataset.switch);
+    });
+  });
 
-      button.addEventListener('click', function () {
-
-        setLanguage(button.dataset.switch);
-
-      });
-
-    }
-  );
-
-  let initialLanguage = 'no';
+  var initialLanguage = 'no';
 
   try {
-
-    const savedLanguage =
-      localStorage.getItem('osall-language');
+    var savedLanguage = localStorage.getItem('osall-language');
 
     if (['no', 'en', 'pl'].includes(savedLanguage)) {
       initialLanguage = savedLanguage;
     }
-
   } catch (error) {
     initialLanguage = 'no';
   }
 
   setLanguage(initialLanguage);
 
+  document.querySelectorAll('a[href]').forEach(function (link) {
+    var href = link.getAttribute('href');
 
-  /* OPEN EXTERNAL LINKS IN NEW TABS */
-
-  document.querySelectorAll('a[href]').forEach(
-    function (link) {
-
-      const href = link.getAttribute('href');
-
-      if (href && /^https?:\/\//i.test(href)) {
-
-        link.setAttribute('target', '_blank');
-
-        link.setAttribute(
-          'rel',
-          'noopener noreferrer'
-        );
-
-      }
-
+    if (href && /^https?:\/\//i.test(href)) {
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
     }
-  );
+  });
 
 })();
-
 </script>
 
 </body>
